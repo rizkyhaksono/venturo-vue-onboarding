@@ -6,7 +6,7 @@ import VueApexCharts from "vue3-apexcharts";
 import vClickOutside from "click-outside-vue3";
 import { registerScrollSpy } from 'vue3-scroll-spy';
 
-import { vMaska } from "maska"
+import { vMaska } from "maska/vue"
 
 import BootstrapVueNext from 'bootstrap-vue-next'
 
